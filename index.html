@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vietnamese Translator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root, html.dark {
+        --background: #111827;
+        --foreground: #f9fafb;
+        --muted-foreground: #9ca3af;
+        --card-background: #1f2937;
+        --card-foreground: #f9fafb;
+        --border: #374151;
+        --primary: #2563eb;
+        --primary-foreground: #ffffff;
+        --primary-hover: #1d4ed8;
+        --destructive: #dc2626;
+        --destructive-hover: #b91c1c;
+        --active-tab-background: #374151;
+        --active-tab-foreground: #ffffff;
+        --tab-foreground: #9ca3af;
+        --tab-hover-background: #1f2937;
+        --input-background: #374151;
+        --bubble-sent-background: #2563eb;
+        --bubble-sent-foreground: #ffffff;
+        --bubble-received-background: #374151;
+        --bubble-received-foreground: #ffffff;
+        --error-background: rgba(220, 38, 38, 0.2);
+        --error-border: #dc2626;
+        --error: #f87171;
+        --success: #4ade80;
+        --correction-original: #f87171;
+        --correction-corrected: #4ade80;
+      }
+
+      html.light {
+        --background: #f9fafb;
+        --foreground: #111827;
+        --muted-foreground: #6b7280;
+        --card-background: #ffffff;
+        --card-foreground: #111827;
+        --border: #e5e7eb;
+        --primary: #3b82f6;
+        --primary-foreground: #ffffff;
+        --primary-hover: #2563eb;
+        --destructive: #ef4444;
+        --destructive-hover: #dc2626;
+        --active-tab-background: #e5e7eb;
+        --active-tab-foreground: #111827;
+        --tab-foreground: #6b7280;
+        --tab-hover-background: #f3f4f6;
+        --input-background: #ffffff;
+        --bubble-sent-background: #3b82f6;
+        --bubble-sent-foreground: #ffffff;
+        --bubble-received-background: #e5e7eb;
+        --bubble-received-foreground: #1f2937;
+        --error-background: rgba(239, 68, 68, 0.1);
+        --error-border: #fca5a5;
+        --error: #dc2626;
+        --success: #16a34a;
+        --correction-original: #ef4444;
+        --correction-corrected: #16a34a;
+      }
+
+      html.yellow {
+        --background: #fefce8;
+        --foreground: #3f3c22;
+        --muted-foreground: #78716c;
+        --card-background: #fffbeb;
+        --card-foreground: #3f3c22;
+        --border: #fde68a;
+        --primary: #ca8a04;
+        --primary-foreground: #ffffff;
+        --primary-hover: #a16207;
+        --destructive: #dc2626;
+        --destructive-hover: #b91c1c;
+        --active-tab-background: #fde047;
+        --active-tab-foreground: #422006;
+        --tab-foreground: #78716c;
+        --tab-hover-background: #fef9c3;
+        --input-background: #fef9c3;
+        --bubble-sent-background: #ca8a04;
+        --bubble-sent-foreground: #ffffff;
+        --bubble-received-background: #fde68a;
+        --bubble-received-foreground: #422006;
+        --error-background: rgba(239, 68, 68, 0.1);
+        --error-border: #fca5a5;
+        --error: #dc2626;
+        --success: #65a30d;
+        --correction-original: #ef4444;
+        --correction-corrected: #65a30d;
+      }
+      
+      html.blue {
+        --background: #e0f2fe;
+        --foreground: #0c4a6e;
+        --muted-foreground: #64748b;
+        --card-background: #f0f9ff;
+        --card-foreground: #0c4a6e;
+        --border: #bae6fd;
+        --primary: #0ea5e9;
+        --primary-foreground: #ffffff;
+        --primary-hover: #0284c7;
+        --destructive: #ef4444;
+        --destructive-hover: #dc2626;
+        --active-tab-background: #bae6fd;
+        --active-tab-foreground: #0369a1;
+        --tab-foreground: #64748b;
+        --tab-hover-background: #e0f2fe;
+        --input-background: #f0f9ff;
+        --bubble-sent-background: #0ea5e9;
+        --bubble-sent-foreground: #ffffff;
+        --bubble-received-background: #bae6fd;
+        --bubble-received-foreground: #0c4a6e;
+        --error-background: rgba(239, 68, 68, 0.1);
+        --error-border: #fca5a5;
+        --error: #dc2626;
+        --success: #16a34a;
+        --correction-original: #ef4444;
+        --correction-corrected: #16a34a;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19",
+    "react/jsx-runtime": "https://esm.sh/react@19/jsx-runtime",
+    "react-dom": "https://esm.sh/react-dom@19",
+    "react-dom/client": "https://esm.sh/react-dom@19/client",
+    "@google/genai": "https://esm.sh/@google/genai",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-[var(--background)]">
+    <div id="root"></div>
+    <script src="https://unpkg.com/@babel/standalone@7.24.8/babel.min.js"></script>
+    <script type="text/babel" data-presets="react,typescript" data-type="module" src="./index.tsx"></script>
+  </body>
+</html>

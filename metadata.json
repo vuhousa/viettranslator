@@ -1,0 +1,8 @@
+{
+  "name": "Live Translator",
+  "description": "A real-time voice and image translation application using the Gemini API.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
